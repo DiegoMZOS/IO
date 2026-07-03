@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<UserConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <LoaderVersion>v1.1_2</LoaderVersion>
+  <BinFolder>bin64</BinFolder>
+  <LaunchGame>true</LaunchGame>
+  <GamePath>D:\Guild Wars 2</GamePath>
+  <ExeName>Gw2-64.exe</ExeName>
+  <Culture>en-US</Culture>
+  <AddonsList Hash="2985933ae55ca918887bca63802d50eb3af21eed">
+    <AddonData>
+      <Name>d3d9_wrapper</Name>
+      <Version>v2.0</Version>
+      <Installed>true</Installed>
+      <Disabled>false</Disabled>
+    </AddonData>
+    <AddonData>
+      <Name>arcdps</Name>
+      <Version>319f906fce1c4ac67ee003f41a17b580  d3d11.dll
+</Version>
+      <Installed>true</Installed>
+      <Disabled>false</Disabled>
+    </AddonData>
+    <AddonData>
+      <Name>arcdps_boontable</Name>
+      <Version>v2.5.5</Version>
+      <Installed>true</Installed>
+      <Disabled>false</Disabled>
+    </AddonData>
+    <AddonData>
+      <Name>gw2radial</Name>
+      <Version>v2.4.0</Version>
+      <Installed>true</Installed>
+      <Disabled>false</Disabled>
+    </AddonData>
+  </AddonsList>
+</UserConfig>
